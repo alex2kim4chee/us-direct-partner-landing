@@ -1,0 +1,20 @@
+# US Direct Partner
+
+US Direct Partner is a Russian-language partner landing page for a free Telegram-based affiliate program.
+
+Canonical URL: https://partner.usourcedirect.com/
+Telegram bot: https://t.me/usdirect_bot?start=partner
+
+Core offer:
+- Free participation with no starter fee and no mandatory personal purchase.
+- Partners receive a personal promo code in Telegram.
+- Customers use the code for purchases of original goods from the United States.
+- Featured product categories include StockX sneakers and streetwear, plus iHerb vitamins, supplements, and wellness products.
+- Partner commission is based on real physical product sales.
+
+Target audience:
+- Marketplace sellers.
+- Telegram channel owners.
+- Niche online stores.
+- Resellers.
+- Creators with an audience interested in US products.
